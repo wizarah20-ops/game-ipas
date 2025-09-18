@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Kuis IPAS Kelas V</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f4f9; }
+    h1 { color: #2c3e50; }
+    #game { margin-top: 30px; }
+    button { margin: 8px; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { opacity: 0.8; }
+    .level { background: #3498db; color: white; }
+    .opsi { background: #ecf0f1; color: #2c3e50; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h1>🎮 Game Kuis IPAS Kelas V</h1>
+  <div id="game">
+    <p>Pilih level untuk memulai:</p>
+    <button class="level" onclick="mulaiGame('mudah')">Level Mudah</button>
+    <button class="level" onclick="mulaiGame('sedang')">Level Sedang</button>
+    <button class="level" onclick="mulaiGame('sulit')">Level Sulit</button>
+    <div id="pertanyaan"></div>
+    <div id="opsi"></div>
+  </div>
+
+  <!-- Urutan penting: soal.js dulu, lalu game.js -->
+  <script src="soal.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
